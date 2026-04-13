@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Continuação CSS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Box Model</h1>
+    <h2>BOX MODEL</h2>
+    <h3>BOX</h3>
+    <a href="https://www.google.com">Google</a>
+    <p><span>L</span>orem jfkdajfkdajfl</p>
+</body>
+
+    
+</body>
+</html>
+
+/* CSS */
+
+h1 {
+    text-align: center;
+    color: purple;
+    background-color: #7fffd4;
+    border-radius: 10px;
+    border-right: dashed ;
+    border-bottom: dashed;
+    padding: 10px;
+    margin: 20px;
+}
+
+h2 {
+    text-align: center;
+    color: #000;
+    background-color: red;
+    border-radius: 5px;
+    border-top-style: dashed;
+    border-left-style: dashed ;
+    border-bottom-style: dashed;
+    border-bottom-right-radius: 5px;
+    padding: 20px 30px 40px 10px;
+    margin: 20px 10px;
+    outline: 1px solid black;
+}
+
+h3 {
+    text-align: center;
+    color: #000;
+    background-color: red;
+    border-right-color: black ;
+    border-right-width: 1px ;
+    border-right-style: dashed;
+    border-bottom-right-radius: 5px;
+    padding: 10px;
+    margin: 20px 10px 30px;
+    outline: 1px solid black;
+}
+
+/* Pseduo-classe */
+h1:hover {
+    background-color:  yellow;
+    text-decoration:  underline;
+    cursor: crosshair;
+}
+
+/* Quando o link está sendo clicado */
+a:active {
+    color: black;
+}
+/* O link já foi visitado */
+a:visited {}
+/* Estado inicial */
+a:link {}
+
+/* Quando o input tem o foco */
+input:focus {}
+
+/* Pseudos-elementos */
+p::first-letter {
+    font-size: 42px;
+    color: red;
+}
+/* Adicionar e estilizar conteudo antes */
+h2::before, h1::before {
+    content: "- ";
+    font-size: 32px;
+    color: yellow;
+}
+/* Adicionar e estilizar conteudo depois */
+h2::after, h1::after {
+    content: " -";
+    font-size: 32px;
+    color: yellow;
+}
